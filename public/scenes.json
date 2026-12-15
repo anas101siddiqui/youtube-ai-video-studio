@@ -1,0 +1,25 @@
+{
+  "fps": 30,
+  "audioUrl": "voiceover.mp3",
+  "characterVideoUrl": "character.mp4",
+  "scenes": [
+    {
+      "id": 1,
+      "type": "character_only",
+      "durationInSeconds": 5,
+      "subtitle": "Want YouTube videos without a camera or an editor? Watch this."
+    },
+    {
+      "id": 2,
+      "type": "character_only",
+      "durationInSeconds": 5,
+      "subtitle": "Built with one JSON file, an AI voice and a presenter clip."
+    },
+    {
+      "id": 3,
+      "type": "character_only",
+      "durationInSeconds": 5,
+      "subtitle": "If this test works, hit subscribe. Full tutorials are coming soon."
+    }
+  ]
+}
